@@ -1,0 +1,20 @@
+GITHUB PAGES - ESTAKHR AZADI
+
+1. Create a new repository on GitHub. For the easiest setup, make it Public and leave it empty (do not add README or .gitignore).
+2. Extract this website package. Open PowerShell in the extracted estakhr-azadi-site folder.
+3. Run:
+
+   Set-ExecutionPolicy -Scope Process Bypass -Force
+   .\publish-to-github.ps1
+
+4. When asked, paste the repository URL, for example:
+   https://github.com/USERNAME/REPOSITORY.git
+5. Complete GitHub sign-in if Git asks for it. Never paste your password or token into this script.
+6. On GitHub open Settings > Pages. Under Build and deployment choose Deploy from a branch, select main and /(root), then Save.
+7. GitHub will show the public Pages URL in Settings > Pages.
+
+IMPORTANT
+- The site is static. Changes stored in localStorage stay in the same browser only; they do not sync to other visitors.
+- The admin page currently uses client-side demo access only. Do not enter real personal data or treat the admin password as secure.
+- Do not commit private student information, identity numbers, phone lists, or real payment data to a public repository.
+- After later updates, run publish-to-github.ps1 again to push the new site files.

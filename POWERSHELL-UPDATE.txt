@@ -1,0 +1,9 @@
+به‌روزرسانی محلی سایت
+
+۱) فایل ZIP را استخراج کنید.
+۲) PowerShell را باز کنید و دستورهای زیر را اجرا کنید (مسیر پوشه سایت را با مسیر واقعی جایگزین کنید):
+
+Set-ExecutionPolicy -Scope Process Bypass -Force
+& ".\update-site.ps1" -SitePath "$HOME\Desktop\estakhr-azadi-site"
+
+برای انتشار روی GitHub Pages، راهنمای GITHUB-PAGES-FA.txt را بخوانید.
